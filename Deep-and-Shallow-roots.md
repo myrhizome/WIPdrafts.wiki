@@ -1,4 +1,4 @@
-#Deep Roots
+# Deep Roots
 * Tiennamen square. Being a child in the third most violent city in china on June 4th. Bullets hitting mosquito netting as my mother's students were killed outside. Televised interrogations giving way to decades of vehement verasure.
 * Learning about blogging as a young medium, in a seminar at the J. School with Orville Schell and Xiao Qiang. Some classmates chose to self-censor and return, others joined our teacher in exile
 * The conditioning of working in a super weird place, where mastering an institutional voice got me safely rewarded over venturing my own
