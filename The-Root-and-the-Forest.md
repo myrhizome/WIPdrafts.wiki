@@ -16,7 +16,7 @@ It has harmed me a lot. It's made me fascinated by openness, and obscurity. So t
 ## my thoughts are not linear 
 They are a forest and what lies underneath. They twist and turn, disappear for a day or a month or a decade. Anniversaries are toxic and the short-sighted, oppressive tempo centrism of Twitter and the 24-hour news cycle. they're round big systems with lots of rhizomatic connections.
 
-#this format frees me to feel out the deep and shallow roots, and decide what to unearth.
+# this format frees me to feel out the deep and shallow roots, and decide what to unearth.
 
 
 _ladies dancing in my head as I write these words include Carol Sanford, Marsha Linehan, Ursula K. Le Guin, and https://en.m.wikipedia.org/wiki/Gaius_Helen_Mohiam
